@@ -6,3 +6,32 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Logs
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local & Environment
+*.local
+
+# Keys, Certificates & Secrets
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+.secrets/
+credentials.json
+service-account*.json
+
+# Testing & Caches
+.nyc_output/
+.vite/
+
+# OS & Editors
+Thumbs.db
+.vscode/*
+.idea/
