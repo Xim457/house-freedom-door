@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的｜購屋能力自由門</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a2292ca5fc65b7e9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F6F54',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F2E5',
+        'on-success-container': '#0B3D2C',
+        'warning': '#A65E00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#573000',
+        'brick-soft': '#FFEDEA',
+        'navy-soft': '#EBF1FF',
+        'light-primary': '#022448',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A5F',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A43B2C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD4',
+        'light-on-secondary-container': '#640C04',
+        'light-tertiary': '#503300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDC',
+        'light-on-tertiary-container': '#452B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#ADC8F5',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#133155',
+        'dark-primary-container': '#1E3A5F',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#FFB4A7',
+        'dark-on-secondary': '#640C04',
+        'dark-secondary-container': '#842417',
+        'dark-on-secondary-container': '#FFDAD4',
+        'dark-tertiary': '#EDBF7F',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#503300',
+        'dark-on-tertiary-container': '#FFEEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#455F87',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'PT Sans', 'Noto Sans TC', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-screen flex flex-col items-center">
+  <div class="w-full max-w-[390px] min-h-screen flex flex-col bg-light-surface pb-24">
+
+    <!-- App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+          <span class="material-symbols-outlined text-title-md">door_open</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-primary leading-tight" data-design-text-token="title-md">購屋能力自由門</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">看清數字，拿回選擇權</span>
+        </div>
+      </div>
+      <span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-brick-soft text-light-secondary" data-design-text-token="label-sm">心理狀態</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Anxiety Scale Before & After Card (1-10) -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-xl p-gutter-md border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h1 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">買房焦慮指數變化（1–10 分）</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">數字化之後，感受一下自己的心理壓力</p>
+          </div>
+        </header>
+
+        <!-- Before Scale -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">試算前：對買房的焦慮感</span>
+            <span id="before-score" class="font-headline text-title-md text-light-secondary tabular-nums" data-design-text-token="title-md">8 / 10</span>
+          </div>
+          <input id="range-before" type="range" min="1" max="10" value="8" aria-label="試算前焦慮分數 1 到 10" class="w-full accent-light-secondary cursor-pointer">
+          <div class="flex justify-between font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            <span>1 平靜</span>
+            <span>5 有點在意</span>
+            <span>10 非常焦慮</span>
+          </div>
+        </div>
+
+        <!-- After Scale -->
+        <div class="flex flex-col gap-gutter-xs pt-2 border-t border-light-outline-variant/30">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">試算後：現在的焦慮感</span>
+            <span id="after-score" class="font-headline text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">4 / 10</span>
+          </div>
+          <input id="range-after" type="range" min="1" max="10" value="4" aria-label="試算後焦慮分數 1 到 10" class="w-full accent-light-primary cursor-pointer">
+          <div class="flex justify-between font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            <span>1 平靜</span>
+            <span>5 有點在意</span>
+            <span>10 非常焦慮</span>
+          </div>
+        </div>
+
+        <!-- Delta Summary -->
+        <div id="anxiety-delta-box" class="p-3 rounded-lg bg-success-container text-on-success-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">self_improvement</span>
+          <p id="anxiety-delta-text" class="font-body text-body-sm text-pretty" data-design-text-token="body-sm">
+            你的焦慮感下降了 4 分。當模糊的恐懼變成具體可調整的數字，壓力自然會鬆開。
+          </p>
+        </div>
+      </article>
+
+      <!-- Willingness to Talk with Family Card -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-xl p-gutter-md border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">和家人討論買房的意願</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">選擇最貼近你現在狀態的選項，沒有標準答案</p>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="與家人討論意願">
+          <label class="flex items-start gap-gutter-sm p-3 rounded-lg border border-light-primary bg-navy-soft cursor-pointer">
+            <input type="radio" name="family-talk" value="ready" checked class="mt-1 text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">願意主動開啟對話</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">帶著整理好的試算表，這週找時間跟父母聊聊</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-gutter-sm p-3 rounded-lg border border-light-outline-variant/60 bg-light-surface-container-low cursor-pointer">
+            <input type="radio" name="family-talk" value="prepare" class="mt-1 text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">先自己多比較幾個方案再說</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">等方向更明確後，再與家人交換意見</span>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-gutter-sm p-3 rounded-lg border border-light-outline-variant/60 bg-light-surface-container-low cursor-pointer">
+            <input type="radio" name="family-talk" value="solo" class="mt-1 text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">暫時傾向靠自己獨立規劃</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">先累積自備款或選擇租屋投資，不急著向家裡開口</span>
+            </div>
+          </label>
+        </div>
+
+        <footer class="pt-1">
+          <button id="save-me-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="save-me-text" class="font-label text-label-lg" data-design-text-token="label-lg">紀錄今日心理筆記</span>
+          </button>
+        </footer>
+      </article>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-1 py-2 grid grid-cols-6 gap-0.5">
+      <a href="../calculator/Calculator.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">試算</span>
+      </a>
+      <a href="../unzip/Unzip.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">donut_large</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">解壓縮</span>
+      </a>
+      <a href="../compare/Compare.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">compare_arrows</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">比較</span>
+      </a>
+      <a href="../family/Family.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">diversity_1</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">世代</span>
+      </a>
+      <a href="../rent-vs-buy/RentVsBuy.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">balance</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">租買</span>
+      </a>
+      <a href="../me/Me.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+        <span class="px-2.5 py-0.5 rounded-full bg-navy-soft flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">我的</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const rBefore = document.getElementById('range-before');
+      const rAfter = document.getElementById('range-after');
+      function updateScale() {
+        const b = Number(rBefore.value);
+        const a = Number(rAfter.value);
+        document.getElementById('before-score').textContent = b + ' / 10';
+        document.getElementById('after-score').textContent = a + ' / 10';
+        const diff = b - a;
+        const box = document.getElementById('anxiety-delta-box');
+        const txt = document.getElementById('anxiety-delta-text');
+        if (diff > 0) {
+          box.className = 'p-3 rounded-lg bg-success-container text-on-success-container flex items-center gap-gutter-sm';
+          txt.textContent = '你的焦慮感下降了 ' + diff + ' 分。當模糊的恐懼變成具體可調整的數字，壓力自然會鬆開。';
+        } else if (diff === 0) {
+          box.className = 'p-3 rounded-lg bg-navy-soft text-light-primary flex items-center gap-gutter-sm';
+          txt.textContent = '焦慮分數持平。建議到「比較」或「租買」看看不同總價與租屋選項，幫自己留出更多彈性。';
+        } else {
+          box.className = 'p-3 rounded-lg bg-warning-container text-on-warning-container flex items-center gap-gutter-sm';
+          txt.textContent = '看清數字後反而覺得更有壓力是正常的，代表你正誠實面對現況。試著把總價調低或延長年限看看！';
+        }
+      }
+      rBefore.addEventListener('input', updateScale);
+      rAfter.addEventListener('input', updateScale);
+
+      document.getElementById('save-me-btn').addEventListener('click', function () {
+        const txt = document.getElementById('save-me-text');
+        txt.textContent = '已紀錄今日狀態！';
+        setTimeout(() => { txt.textContent = '紀錄今日心理筆記'; }, 2000);
+      });
+    })();
+  </script>
+
+
+</body></html>

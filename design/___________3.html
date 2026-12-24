@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>世代｜購屋能力自由門</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a2292ca5fc65b7e9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F6F54',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F2E5',
+        'on-success-container': '#0B3D2C',
+        'warning': '#A65E00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#573000',
+        'brick-soft': '#FFEDEA',
+        'navy-soft': '#EBF1FF',
+        'light-primary': '#022448',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A5F',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A43B2C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD4',
+        'light-on-secondary-container': '#640C04',
+        'light-tertiary': '#503300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDC',
+        'light-on-tertiary-container': '#452B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#ADC8F5',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#133155',
+        'dark-primary-container': '#1E3A5F',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#FFB4A7',
+        'dark-on-secondary': '#640C04',
+        'dark-secondary-container': '#842417',
+        'dark-on-secondary-container': '#FFDAD4',
+        'dark-tertiary': '#EDBF7F',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#503300',
+        'dark-on-tertiary-container': '#FFEEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#455F87',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'PT Sans', 'Noto Sans TC', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-screen flex flex-col items-center">
+  <div class="w-full max-w-[390px] min-h-screen flex flex-col bg-light-surface pb-24">
+
+    <!-- App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+          <span class="material-symbols-outlined text-title-md">door_open</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-primary leading-tight" data-design-text-token="title-md">購屋能力自由門</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">看清數字，拿回選擇權</span>
+        </div>
+      </div>
+      <span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-brick-soft text-light-secondary" data-design-text-token="label-sm">世代對話</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Parents' Retirement Fund Before/After Support Bars -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-xl p-gutter-md border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">父母退休準備金：資助前後對比</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">先確認長輩的退休安全底線，再談資助金額</p>
+        </header>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">父母退休金（萬元）</span>
+            <input id="fam-fund" type="number" inputmode="numeric" value="650" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">預計資助（萬元）</span>
+            <input id="fam-gift" type="number" inputmode="numeric" value="80" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <!-- Before / After Bars -->
+        <div class="flex flex-col gap-gutter-sm pt-1">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">資助前退休準備</span>
+              <span id="bar-before-val" class="font-mono text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">650 萬</span>
+            </div>
+            <div class="w-full h-5 rounded-md bg-light-surface-container-low overflow-hidden">
+              <div class="h-full bg-light-primary rounded-md" style="width: 100%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">資助後剩餘準備</span>
+              <span id="bar-after-val" class="font-mono text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">570 萬 (87.7%)</span>
+            </div>
+            <div class="w-full h-5 rounded-md bg-light-surface-container-low overflow-hidden">
+              <div id="bar-after-fill" class="h-full bg-light-secondary rounded-md transition-colors duration-state-change" style="width: 87.7%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="fam-alert" class="p-3 rounded-md bg-success-container text-on-success-container flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">verified_user</span>
+          <p id="fam-alert-text" class="font-body text-body-sm text-pretty" data-design-text-token="body-sm">
+            資助後父母仍保有 87.7% 退休準備金，高於建議安全水位（70%），不致影響長輩晚年生活品質。
+          </p>
+        </div>
+      </article>
+
+      <!-- Editable Family Conversation Script with Copy Button -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-xl p-gutter-md border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs">
+          <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">家庭對話腳本（可自行編輯）</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">選擇語氣模板後微調內容，傳送給家人開啟理性討論</p>
+        </header>
+
+        <!-- Tone Selector Pills -->
+        <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="選擇對話語氣">
+          <button type="button" data-tone="warm" class="tone-btn px-3 py-1.5 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary">溫和報備型</button>
+          <button type="button" data-tone="data" class="tone-btn px-3 py-1.5 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface-variant">理性數據型</button>
+          <button type="button" data-tone="decline" class="tone-btn px-3 py-1.5 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface-variant">婉拒資助型</button>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="sr-only">對話腳本內容</span>
+          <textarea id="script-box" rows="6" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 p-3 font-body text-body-md text-light-on-surface leading-relaxed focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">爸媽，我最近把自己的收支和頭期款試算過一遍，想跟你們分享一下目前的想法。如果以 1,350 萬的房子來說，靠我自己目前大概差 80 萬，但我不希望影響到你們的退休生活。這週末吃飯時，我們可以一起看看這份數字，聽聽你們的想法嗎？</textarea>
+        </label>
+
+        <footer class="flex items-center justify-end gap-gutter-sm">
+          <button id="copy-script-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-light-secondary text-light-on-secondary hover:opacity-90 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span id="copy-script-text" class="font-label text-label-lg" data-design-text-token="label-lg">複製對話腳本</span>
+          </button>
+        </footer>
+      </article>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-1 py-2 grid grid-cols-6 gap-0.5">
+      <a href="../calculator/Calculator.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">試算</span>
+      </a>
+      <a href="../unzip/Unzip.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">donut_large</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">解壓縮</span>
+      </a>
+      <a href="../compare/Compare.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">compare_arrows</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">比較</span>
+      </a>
+      <a href="../family/Family.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+        <span class="px-2.5 py-0.5 rounded-full bg-navy-soft flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">diversity_1</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">世代</span>
+      </a>
+      <a href="../rent-vs-buy/RentVsBuy.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">balance</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">租買</span>
+      </a>
+      <a href="../me/Me.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">我的</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const fundEl = document.getElementById('fam-fund');
+      const giftEl = document.getElementById('fam-gift');
+      function updateBars() {
+        const fund = Math.max(100, Number(fundEl.value) || 0);
+        const gift = Math.min(fund, Math.max(0, Number(giftEl.value) || 0));
+        const after = fund - gift;
+        const pct = (after / fund) * 100;
+        document.getElementById('bar-before-val').textContent = fund.toLocaleString('zh-TW') + ' 萬';
+        document.getElementById('bar-after-val').textContent = after.toLocaleString('zh-TW') + ' 萬 (' + pct.toFixed(1) + '%)';
+        document.getElementById('bar-after-fill').style.width = pct.toFixed(1) + '%';
+
+        const alertBox = document.getElementById('fam-alert');
+        const alertTxt = document.getElementById('fam-alert-text');
+        if (pct >= 70) {
+          alertBox.className = 'p-3 rounded-md bg-success-container text-on-success-container flex items-start gap-gutter-sm';
+          alertTxt.textContent = '資助後父母仍保有 ' + pct.toFixed(1) + '% 退休準備金，高於建議安全水位（70%），不致影響長輩晚年生活品質。';
+        } else {
+          alertBox.className = 'p-3 rounded-md bg-warning-container text-on-warning-container flex items-start gap-gutter-sm';
+          alertTxt.textContent = '資助後退休準備金降至 ' + pct.toFixed(1) + '%，低於建議水位（70%），建議降低資助額或改以低總價方案代替。';
+        }
+      }
+      fundEl.addEventListener('input', updateBars);
+      giftEl.addEventListener('input', updateBars);
+
+      const scripts = {
+        warm: '爸媽，我最近把自己的收支和頭期款試算過一遍，想跟你們分享一下目前的想法。如果以 1,350 萬的房子來說，靠我自己目前大概差 80 萬，但我不希望影響到你們的退休生活。這週末吃飯時，我們可以一起看看這份數字，聽聽你們的想法嗎？',
+        data: '爸媽，我用購屋試算工具整理了目前月收 9 萬、月還款約 3.4 萬的現金流表。若你們有餘裕協助 80 萬頭期款，我的收支比可壓在 39% 以內，也不會動用到你們超過 15% 的退休金。我想先讓你們知道這些具體數字再一起決定。',
+        decline: '爸媽，謝謝你們一直擔心我買房的事！我最近仔細算過收支與租屋投資的比較，目前決定先維持租屋並穩定存股累積資產，這兩年先不用動用你們的退休金，請你們安心把錢留給自己旅遊和照顧健康。'
+      };
+
+      const scriptBox = document.getElementById('script-box');
+      document.querySelectorAll('.tone-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.tone-btn').forEach(b => {
+            b.className = 'tone-btn px-3 py-1.5 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface-variant';
+          });
+          this.className = 'tone-btn px-3 py-1.5 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary';
+          scriptBox.value = scripts[this.dataset.tone];
+        });
+      });
+
+      document.getElementById('copy-script-btn').addEventListener('click', function () {
+        const txt = document.getElementById('copy-script-text');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(scriptBox.value).catch(function () {});
+        }
+        txt.textContent = '已複製對話腳本！';
+        setTimeout(() => { txt.textContent = '複製對話腳本'; }, 2000);
+      });
+    })();
+  </script>
+
+
+</body></html>

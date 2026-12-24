@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #1f6f54;
+  --color-on-success: #ffffff;
+  --color-success-container: #d3f2e5;
+  --color-on-success-container: #0b3d2c;
+
+  --color-warning: #a65e00;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #ffe8c7;
+  --color-on-warning-container: #573000;
+
+  --color-brick-soft: #ffedea;
+  --color-navy-soft: #ebf1ff;
+
+  --color-primary: #022448;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1e3a5f;
+  --color-on-primary-container: #ffffff;
+
+  --color-secondary: #a43b2c;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffdad4;
+  --color-on-secondary-container: #640c04;
+
+  --color-tertiary: #503300;
+  --color-tertiary-container: #ffeedc;
+  --color-on-tertiary-container: #452b00;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-surface: #fcf9f5;
+  --color-surface-dim: #dcdad6;
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #f6f3ef;
+  --color-surface-container: #f0ede9;
+  --color-surface-high: #ebe8e4;
+  --color-surface-highest: #e5e2de;
+
+  --color-on-surface: #1c1c1a;
+  --color-on-surface-variant: #43474e;
+  --color-outline: #74777f;
+  --color-outline-variant: #c4c6cf;
+
+  --font-display: "Archivo", "Noto Sans TC", sans-serif;
+  --font-headline: "Archivo", "Noto Sans TC", sans-serif;
+  --font-body: "PT Sans", "Noto Sans TC", sans-serif;
+  --font-mono: "PT Mono", "Noto Sans TC", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #fcf9f5;
+    color: #1c1c1a;
+    font-family: "PT Sans", "Noto Sans TC", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #fcf9f5;
+    color: #1c1c1a;
+  }
+
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    opacity: 0.5;
+  }
+
+  input[type="range"] {
+    height: 6px;
+    border-radius: 9999px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Native details summary marker reset */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}

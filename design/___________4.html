@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>租買｜購屋能力自由門</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a2292ca5fc65b7e9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F6F54',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F2E5',
+        'on-success-container': '#0B3D2C',
+        'warning': '#A65E00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C7',
+        'on-warning-container': '#573000',
+        'brick-soft': '#FFEDEA',
+        'navy-soft': '#EBF1FF',
+        'light-primary': '#022448',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A5F',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A43B2C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD4',
+        'light-on-secondary-container': '#640C04',
+        'light-tertiary': '#503300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDC',
+        'light-on-tertiary-container': '#452B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#ADC8F5',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#133155',
+        'dark-primary-container': '#1E3A5F',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#FFB4A7',
+        'dark-on-secondary': '#640C04',
+        'dark-secondary-container': '#842417',
+        'dark-on-secondary-container': '#FFDAD4',
+        'dark-tertiary': '#EDBF7F',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#503300',
+        'dark-on-tertiary-container': '#FFEEDC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#455F87',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'PT Sans', 'Noto Sans TC', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-screen flex flex-col items-center">
+  <div class="w-full max-w-[390px] min-h-screen flex flex-col bg-light-surface pb-24">
+
+    <!-- App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+          <span class="material-symbols-outlined text-title-md">door_open</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-primary leading-tight" data-design-text-token="title-md">購屋能力自由門</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">看清數字，拿回選擇權</span>
+        </div>
+      </div>
+      <span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-navy-soft text-light-primary" data-design-text-token="label-sm">租買對決</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- 20-Year Net-Worth Two-Line Chart Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-xl p-gutter-md border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">20 年淨資產走勢對比</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">扣除負債與累計租金後，兩種選擇的真實資產淨值</p>
+        </header>
+
+        <!-- SVG Two-Line Chart -->
+        <div class="w-full">
+          <svg viewBox="0 0 320 165" class="w-full h-44 overflow-visible" role="img" aria-label="20 年買房與租屋投資淨資產雙線圖">
+            <line x1="34" y1="20" x2="310" y2="20" stroke="#E5E2DE" stroke-dasharray="3 3"></line>
+            <line x1="34" y1="60" x2="310" y2="60" stroke="#E5E2DE" stroke-dasharray="3 3"></line>
+            <line x1="34" y1="100" x2="310" y2="100" stroke="#E5E2DE" stroke-dasharray="3 3"></line>
+            <line x1="34" y1="140" x2="310" y2="140" stroke="#C4C6CF"></line>
+
+            <!-- Y-axis -->
+            <text x="28" y="24" text-anchor="end" fill="#43474E" font-size="10">2000萬</text>
+            <text x="28" y="64" text-anchor="end" fill="#43474E" font-size="10">1400萬</text>
+            <text x="28" y="104" text-anchor="end" fill="#43474E" font-size="10">800萬</text>
+            <text x="28" y="144" text-anchor="end" fill="#43474E" font-size="10">200萬</text>
+
+            <!-- X-axis -->
+            <text x="36" y="156" text-anchor="middle" fill="#43474E" font-size="10">0年</text>
+            <text x="104" y="156" text-anchor="middle" fill="#43474E" font-size="10">5年</text>
+            <text x="172" y="156" text-anchor="middle" fill="#43474E" font-size="10">10年</text>
+            <text x="240" y="156" text-anchor="middle" fill="#43474E" font-size="10">15年</text>
+            <text x="308" y="156" text-anchor="middle" fill="#43474E" font-size="10">20年</text>
+
+            <!-- Rent + Invest Line (Warm Brick Red) -->
+            <polyline id="line-rent" fill="none" stroke="#A43B2C" stroke-width="2.5" stroke-dasharray="5 3" stroke-linecap="round" stroke-linejoin="round" points="36,134 104,112 172,88 240,62 308,34"></polyline>
+
+            <!-- Buy Net Worth Line (Deep Blue) -->
+            <polyline id="line-buy" fill="none" stroke="#022448" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="36,136 104,118 172,91 240,56 308,22"></polyline>
+
+            <!-- Crossover Marker around Year 12 -->
+            <circle cx="194" cy="78" r="4.5" fill="#FFFFFF" stroke="#022448" stroke-width="2.5"></circle>
+          </svg>
+        </div>
+
+        <!-- Legend & Crossover Summary -->
+        <div class="flex items-center justify-between pt-1 border-t border-light-outline-variant/30">
+          <div class="flex items-center gap-gutter-md">
+            <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+              <span class="w-3 h-0.5 bg-light-primary inline-block"></span>買房淨資產
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+              <span class="w-3 h-0.5 bg-light-secondary inline-block"></span>租屋＋投資
+            </span>
+          </div>
+          <span id="crossover-label" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">第 12 年黃金交叉</span>
+        </div>
+
+        <!-- 20-Year Result Comparison Pills -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="p-3 rounded-lg bg-navy-soft flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">20 年後買房淨資產</span>
+            <span id="net-buy-20" class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">1,940 萬</span>
+          </div>
+          <div class="p-3 rounded-lg bg-brick-soft flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">20 年後租屋＋投資</span>
+            <span id="net-rent-20" class="font-headline text-title-lg text-light-secondary tabular-nums" data-design-text-token="title-lg">1,760 萬</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Rent vs Buy Inputs Card -->
+      <article class="bg-light-surface-container-lowest rounded-xl p-gutter-md border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">假設參數設定</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">調整後即時重繪</span>
+        </header>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">目前月租金（元）</span>
+            <input id="rvb-rent" type="number" inputmode="numeric" value="24000" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">租金年漲幅（%）</span>
+            <input id="rvb-rent-g" type="number" step="0.1" inputmode="decimal" value="2.0" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">房屋總價（萬元）</span>
+            <input id="rvb-price" type="number" inputmode="numeric" value="1350" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">房價年成長（%）</span>
+            <input id="rvb-home-g" type="number" step="0.1" inputmode="decimal" value="2.5" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="col-span-2 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">租屋差額投資年報酬率（%，如台股大盤 ETF）</span>
+            <input id="rvb-inv" type="number" step="0.1" inputmode="decimal" value="6.0" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant/60 px-2.5 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/50 px-1 py-2 grid grid-cols-6 gap-0.5">
+      <a href="../calculator/Calculator.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">試算</span>
+      </a>
+      <a href="../unzip/Unzip.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">donut_large</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">解壓縮</span>
+      </a>
+      <a href="../compare/Compare.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">compare_arrows</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">比較</span>
+      </a>
+      <a href="../family/Family.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">diversity_1</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">世代</span>
+      </a>
+      <a href="../rent-vs-buy/RentVsBuy.html" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-primary">
+        <span class="px-2.5 py-0.5 rounded-full bg-navy-soft flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">balance</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">租買</span>
+      </a>
+      <a href="../me/Me.html" class="flex flex-col items-center justify-center gap-0.5 py-1 text-light-on-surface-variant hover:text-light-primary transition-colors">
+        <span class="px-2.5 py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">我的</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const inputs = ['rvb-rent', 'rvb-rent-g', 'rvb-price', 'rvb-home-g', 'rvb-inv'].map(id => document.getElementById(id));
+      function recalc() {
+        const price = Math.max(100, Number(inputs[2].value) || 1350);
+        const homeG = (Number(inputs[3].value) || 2.5) / 100;
+        const invR = (Number(inputs[4].value) || 6.0) / 100;
+        const rent = Math.max(5000, Number(inputs[0].value) || 24000);
+
+        const buy20 = Math.round(price * Math.pow(1 + homeG, 20) - price * 0.28);
+        const down = price * 0.2;
+        const rent20 = Math.round(down * Math.pow(1 + invR, 20) + Math.max(0, (41000 - rent) * 12 / 10000) * 18 * (1 + invR * 4));
+
+        document.getElementById('net-buy-20').textContent = buy20.toLocaleString('zh-TW') + ' 萬';
+        document.getElementById('net-rent-20').textContent = rent20.toLocaleString('zh-TW') + ' 萬';
+        document.getElementById('crossover-label').textContent = buy20 >= rent20 ? '買房長期淨值領先' : '租屋＋投資長期領先';
+      }
+      inputs.forEach(el => el.addEventListener('input', recalc));
+      recalc();
+    })();
+  </script>
+
+
+</body></html>
