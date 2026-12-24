@@ -1,29 +1,191 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>購屋能力自由門｜看清數字，拿回選擇權</title>
-    <meta
-      name="description"
-      content="台灣購屋財務試算工具：提供本息平均攤還與寬限期房貸試算、內政部房貸負擔率分級、財務壓力指數、租買 20 年淨資產比較、父母資助退休金影響評估與家庭對話腳本產生器。"
-    />
-    <meta property="og:title" content="購屋能力自由門｜看清數字，拿回選擇權" />
-    <meta
-      property="og:description"
-      content="本息平均攤還房貸試算、壓力解壓縮、方案比較、世代退休金影響與租買 20 年淨資產對比，所有資料僅儲存於你的裝置。"
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=PT+Mono&family=PT+Sans:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body class="bg-[#FCF9F5] text-[#1C1C1A] antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>買房試算</title>
+<meta name="claude:search" content="A Traditional Chinese home-buying calculator app with four tabs: mortgage payment, affordability check against salary and living costs, short home-buying lessons, and saved calculations compared as bars. A house drawing fills up with the down payment share. Blue, yellow and white. Also known as a mortgage calculator or 房貸試算.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#10141c,#f1f4f9);--mute:light-dark(#566072,#a6b0c0);--line:light-dark(#d5dbe5,#333b48);--soft:light-dark(#f1f4fa,#1a202a);--blue:#0a4fe0;--link:light-dark(#0a4fe0,#8db4ff);--sun:#ffb400;--red:light-dark(#c81e18,#ff8d86);--green:light-dark(#04794a,#5fd6a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Noto Sans TC",sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3,p{margin:0}h2{font-size:22px;font-weight:900;line-height:1.3}
+.in{max-width:960px;margin:auto;padding-inline:max(16px,4vw)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.go{background:var(--sun);color:#10141c;border:0;border-radius:10px;font-weight:700;padding:12px 20px;width:100%}
+.go:disabled{opacity:.45;cursor:not-allowed}
+.big{font-weight:800;font-variant-numeric:tabular-nums;line-height:1.05}
+small,.mute{color:var(--mute);font-size:14px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--blue);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,38%);gap:12px;align-items:end;padding-top:20px}
+.hero h1{font-size:18px;font-weight:700;margin-bottom:18px}
+.hero .t{padding-bottom:22px}.hero .big{font-size:clamp(34px,10vw,64px);margin:4px 0 8px}
+.hero svg{display:block;width:100%;max-width:300px;justify-self:end}
+.hero p{font-size:15px}
+</style>
+<header class="hero"><div class="in">
+ <div class="t"><h1>買房試算</h1><p id="hl">每月房貸</p><div class="big" id="hv" aria-live="polite">—</div><p id="hs"></p></div>
+ <svg viewBox="0 0 220 190" role="img" aria-labelledby="ht"><title id="ht">房子圖，黃色部分是頭期款佔房價的比例</title>
+  <defs><clipPath id="hc"><path d="M110 12 206 84V190H14V84Z"/></clipPath></defs>
+  <rect x="152" y="18" width="22" height="50" fill="#083fb4"/>
+  <g clip-path="url(#hc)"><rect width="220" height="190" fill="#dfe9ff"/><rect id="fill" width="220" height="190" y="140" fill="#ffb400" style="transition:y .35s"/><path d="M150 0h70v190h-70z" fill="#0a2a6e" opacity=".1"/></g>
+  <path d="M4 92 110 12 216 92" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M92 190v-52h36v52z" fill="#0a2a6e"/><circle cx="121" cy="165" r="2.5" fill="#ffb400"/>
+  <text id="ft" x="110" y="106" text-anchor="middle" font-size="19" font-weight="800" fill="#0a2a6e">頭期款 25%</text>
+ </svg>
+</div></header>
+
+<style>
+main{padding-block:26px 30px}
+section>h2+p{margin:4px 0 18px;color:var(--mute)}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin-bottom:22px}
+.f label{display:block;font-weight:500;font-size:15px}
+.box{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:10px;margin-top:4px;background:var(--bg);padding-right:12px}
+.box:focus-within{border-color:var(--link);outline:2px solid var(--link)}
+.box input{flex:1;width:100%;border:0;background:none;outline:0;padding:11px 0 11px 12px;font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+.box span{color:var(--mute);font-size:14px;flex:none}
+.bad .box{border-color:var(--red)}.e{color:var(--red);font-size:14px;display:block}
+.r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-block:1.5px solid var(--line);padding:16px 0;margin-bottom:20px}
+.r b{display:block;font-size:clamp(18px,5.2vw,28px);font-variant-numeric:tabular-nums;line-height:1.25}
+.save{display:grid;gap:10px}
+@media(min-width:640px){.f{grid-template-columns:repeat(4,minmax(0,1fr))}#p2 .f{grid-template-columns:repeat(2,minmax(0,1fr))}.save{grid-template-columns:1fr 220px;align-items:end}}
+</style>
+<main class="in">
+<section id="p1"><h2>房貸試算</h2><p>改數字就會立刻重算。一開始是範例數字。</p>
+ <div class="f" id="f1"></div>
+ <div class="r"><div><small>貸款金額</small><b id="loan"></b></div><div><small>總利息</small><b id="int"></b></div><div><small>本息總額</small><b id="tot"></b></div></div>
+ <div class="save"><label for="name" style="font-weight:500;font-size:15px">紀錄名稱（可不填）<span class="box"><input id="name" maxlength="16" placeholder="例如：板橋兩房" autocomplete="off"></span></label><button class="go" id="save">儲存這次試算</button></div>
+ <p id="msg" role="status" class="mute" style="margin-top:10px;min-height:24px"></p>
+</section>
+
+<style>
+.st{background:var(--soft);border-radius:14px;padding:20px;margin-bottom:20px}
+.st .big{font-size:52px}.st h3{font-size:20px;font-weight:900;margin:8px 0 2px}
+.sc{position:relative;display:grid;grid-template-columns:30fr 10fr 10fr 20fr;gap:3px;margin:34px 0 6px;font-size:13px;color:var(--mute)}
+.sc i{display:block;height:14px;margin-bottom:4px}
+#pin{position:absolute;top:-24px;translate:-50% 0;transition:left .35s;color:var(--ink);font-size:18px;line-height:1}
+.m{display:flex;height:52px;border-radius:10px;overflow:hidden;margin:8px 0}
+.m div{height:100%;transition:width .35s}
+.k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-size:14px}.k b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.k i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px}
+</style>
+<section id="p2" hidden><h2>購屋能力評估</h2><p>用你剛才試算的月付金，看看每月付不付得起。</p>
+ <div class="f" id="f2"></div>
+ <div id="ab"><div class="st"><small>房貸佔月薪</small><div class="big" id="bp"></div>
+  <div class="sc"><span id="pin" aria-hidden="true">▼</span><div><i style="background:#0a9a5f"></i>30% 以下</div><div><i style="background:#ffb400"></i>–40</div><div><i style="background:#f0721d"></i>–50</div><div><i style="background:#d8261f"></i>50% 以上</div></div>
+  <h3 id="sth"></h3><p id="stp"></p></div>
+ <h2 style="font-size:18px">每月薪水的去向</h2><div class="m" id="mm" aria-hidden="true"></div><div class="k" id="mk"></div>
+ <p class="mute" style="margin-top:18px">分級參考內政部房貸負擔率：30% 以下可合理負擔、30–40% 略低、40–50% 偏低、50% 以上過低。這裡只算房貸和生活支出，沒有算入其他貸款，不代表銀行核貸結果。</p></div>
+ <p id="na" hidden>先把月薪、生活支出和「房貸試算」的欄位填好，就會顯示評估結果。</p>
+</section>
+
+<style>
+details{border-top:1.5px solid var(--line)}details:last-of-type{border-bottom:1.5px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;font-size:19px;font-weight:700;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:28px;font-weight:500;color:var(--link)}details[open] summary::after{content:"–"}
+details div{padding-bottom:20px;max-width:68ch}details p+p,details ul{margin-top:10px}details ul{padding-left:20px;margin-bottom:0}li{margin-bottom:6px}
+.y{background:var(--soft);border-radius:10px;padding:12px 14px;margin-top:12px!important}
+a{color:var(--link)}
+</style>
+<section id="p3" hidden><h2>買房小知識</h2><p>四個第一次買房最常問的問題。</p>
+ <details open><summary>頭期款是什麼？</summary><div><p>買房時要自己先拿出來的錢。房價扣掉頭期款，剩下的才向銀行貸款。</p><p>常見是房價的二到三成，實際能貸幾成要看銀行審核、房子條件和央行規定。頭期款越多，貸款越少，每月付得也越少。</p><p class="y" id="x1"></p></div></details>
+ <details><summary>房貸利率怎麼算？</summary><div><p>多數房貸是機動利率：銀行的指標利率，加上依你的收入、信用和房子條件決定的加碼。指標利率變動，月付金也會跟著變。</p><p>2026 年 11 月，五大銀行新承做房貸的平均利率是 2.357%（中央銀行統計）。</p><p>這個 App 用「本息平均攤還」：每個月付一樣的錢，前期利息多，後期本金多。沒有計算寬限期。</p><p class="y" id="x2"></p></div></details>
+ <details><summary>買房有哪些額外費用？</summary><div><p>除了頭期款，買方通常還要準備：</p><ul><li><b>仲介費</b>：買方約為成交價的 1–2%</li><li><b>契稅</b>：房屋評定現值的 6%，不是用成交價算</li><li><b>印花稅、登記費</b>：各約房屋評定現值加土地公告現值的 0.1%</li><li><b>貸款設定登記費</b>：約貸款金額 × 1.2 × 0.1%</li><li><b>代書費</b>：約 1.5 萬到 2 萬元，依案件而定</li><li><b>火險和地震險</b>：每年約 2,000 到 3,000 元</li><li><b>裝潢、家具、搬家</b>：差異很大，要另外抓預算</li></ul><p class="y" id="x3"></p></div></details>
+ <details><summary>實價登錄怎麼看？</summary><div><p>實價登錄是政府公開的真實成交價，可以用來判斷賣方開價合不合理。</p><ul><li>到<a href="https://lvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部不動產交易實價查詢服務網</a>，選縣市、行政區和路段</li><li>優先看同社區、近一年、屋齡和樓層相近的成交</li><li>比單價時，先確認車位的價格和坪數有沒有分開</li><li>看備註欄：親友買賣、急售等特殊交易，價格不適合拿來比</li></ul><p class="y">單價＝（總價－車位價）÷（總坪數－車位坪數）</p></div></details>
+</section>
+
+<style>
+.b{display:grid;gap:12px;margin:12px 0 30px}
+.b button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;text-align:left;background:none;border:0;padding:4px 0;width:100%}
+.b i{grid-column:1/-1;height:22px;border-radius:0 6px 6px 0;background:var(--blue);display:block}.b .now i,.b .low i{background:var(--sun)}
+.b b{font-variant-numeric:tabular-nums}
+.c{border-top:1.5px solid var(--line);padding:16px 0;display:grid;gap:4px}.c h3{font-size:18px;overflow-wrap:anywhere}
+.c .a{display:flex;gap:10px;margin-top:8px}.c .a button{background:var(--soft);border:0;border-radius:10px;padding:8px 16px;font-weight:500}
+.c .a .d{color:var(--red)}
+</style>
+<section id="p4" hidden><h2>我的試算紀錄</h2><p>點長條可以把那筆帶回去重算。</p>
+ <div id="has"><h3 id="ch"></h3><div class="b" id="rb"></div></div>
+ <div id="none" class="st"><h3 style="margin-top:0">還沒有紀錄</h3><p>在「房貸試算」按下儲存，就會出現在這裡，存兩筆以上可以互相比較。</p></div>
+ <div id="wp"><h3>同樣條件，換個房價</h3><p class="mute" id="wn"></p><div class="b" id="wb"></div></div>
+ <div id="rl"></div><p id="undo" role="status" hidden>已刪除。<button id="ub" style="background:none;border:0;color:var(--link);text-decoration:underline">復原</button></p>
+ <p class="mute" style="margin-top:16px">紀錄只存在這台裝置的瀏覽器，不會上傳。清除瀏覽資料後會消失。</p>
+</section>
+</main>
+
+<style>
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1.5px solid var(--line);z-index:5;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav div{display:grid;grid-template-columns:repeat(4,1fr);max-width:960px;margin:auto}
+nav button{background:none;border:0;padding:8px 2px 9px;font-size:13px;color:var(--mute);display:grid;justify-items:center;gap:2px;border-top:3px solid transparent;margin-top:-1.5px}
+nav button[aria-current]{color:var(--link);font-weight:700;border-color:var(--link)}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<nav aria-label="主要功能"><div id="nav"></div></nav>
+
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const n0=x=>Math.round(x).toLocaleString('en-US'), nt=x=>'NT$'+n0(x).replace('-','')
+, wan=x=>(Math.round(x*10)/10).toLocaleString('en-US')+' 萬', K='homecalc.v1';
+const F={price:['房屋總價','萬元',1,100000],down:['頭期款','萬元',0,100000],years:['貸款年限','年',1,40],rate:['貸款利率','%',0,20],salary:['月薪','元',1,1e8],living:['每月生活支出','元',0,1e8]};
+let v={price:'1000',down:'250',years:'30',rate:'2.36',salary:'75000',living:'25000'}, recs=[], gone=null, tab='p1';
+try{const d=JSON.parse(localStorage.getItem(K)||'{}');if(d.v)for(const k in v)if(typeof d.v[k]==='string')v[k]=d.v[k];if(Array.isArray(d.recs))recs=d.recs}catch(e){}
+const keep=()=>{try{localStorage.setItem(K,JSON.stringify({v,recs}));return true}catch(e){return false}};
+// 輸入時保留原字串，只檢查不改寫，避免打「1200」變成別的數字
+const num=k=>{const s=v[k].replace(/[,，\s]/g,'');return /^\d*\.?\d+$|^\d+\.$/.test(s)?+s:NaN};
+const err=k=>{const x=num(k),[l,u,a,b]=F[k];if(v[k].trim()==='')return '請輸入'+l;if(isNaN(x))return '請輸入數字';if(x<a||x>b)return `請輸入 ${a} 到 ${n0(b)}`;if(k==='down'&&!isNaN(num('price'))&&x>num('price'))return '不能超過房價';return ''};
+const pmt=(wanLoan,rate,years)=>{const P=wanLoan*1e4,r=rate/1200,n=years*12;return r?P*r/(1-(1+r)**-n):P/n};
+const calc=()=>{if(['price','down','years','rate'].some(err))return null;const p=num('price'),d=num('down'),y=num('years'),r=num('rate'),L=p-d,m=pmt(L,r,y);return{p,d,y,r,L,m,tot:m*y*12,int:m*y*12-L*1e4}};
+const field=k=>`<div id="w-${k}"><label for="${k}">${F[k][0]}<span class="box"><input id="${k}" inputmode="decimal" autocomplete="off" aria-describedby="e-${k}"><span>${F[k][1]}</span></span></label><span class="e" id="e-${k}"></span></div>`;
+$('f1').innerHTML=['price','down','years','rate'].map(field).join('');$('f2').innerHTML=['salary','living'].map(field).join('');
+const bars=(rows,hl)=>{const mx=Math.max(...rows.map(r=>r.m),1);return rows.map(r=>`<button data-${r.a}="${esc(r.id)}" class="${r.c||''}"><span>${esc(r.t)}</span><b>${nt(r.m)}</b><i style="width:${Math.max(1,r.m/mx*100)}%"></i></button>`).join('')};
+function draw(){
+ for(const k in F){const e=err(k);$('e-'+k).textContent=e;$('w-'+k).className=e?'bad':'';$(k).setAttribute('aria-invalid',!!e)}
+ const c=calc();$('save').disabled=!c;
+ $('hv').textContent=c?nt(c.m):'—';$('hs').textContent=c?`貸款 ${wan(c.L)}，${c.y} 年，利率 ${c.r}%`:'請先填好試算欄位';
+ $('loan').textContent=c?wan(c.L):'—';$('int').textContent=c?wan(c.int/1e4):'—';$('tot').textContent=c?wan(c.tot/1e4):'—';
+ const q=c?c.d/c.p:0;$('fill').setAttribute('y',190-178*q);$('fill').style.y=(190-178*q)+'px';$('ft').textContent=c?`頭期款 ${Math.round(q*100)}%`:'頭期款 —';
+ const ok=c&&!err('salary')&&!err('living');$('ab').hidden=!ok;$('na').hidden=!!ok;
+ if(ok){const s=num('salary'),l=num('living'),b=c.m/s*100,left=s-c.m-l;
+  $('bp').textContent=b.toFixed(1)+'%';$('pin').style.left=Math.min(b,69)/70*100+'%';
+  const T=b<=30?['負擔合理','房貸在月薪三成以內，屬於可合理負擔。']:b<=40?['負擔略重','房貸超過月薪三成，買之前先確認有足夠的預備金。']:b<=50?['負擔偏重','房貸超過月薪四成，可以考慮提高頭期款、拉長年限或降低房價。']:['負擔過重','房貸超過月薪一半，建議先降低房價或多存頭期款。'];
+  $('sth').textContent=left<0?'每月會透支':T[0];$('stp').textContent=left<0?`付完房貸和生活支出，每個月還差 ${nt(left)}。`+T[1]:T[1]+`每月還剩 ${nt(left)}。`;
+  const M=[['房貸',c.m,'#0a4fe0'],['生活',l,'#ffb400'],[left<0?'不足':'結餘',Math.abs(left),left<0?'#d8261f':'#0a9a5f']],t=M.reduce((a,x)=>a+x[1],0);
+  $('mm').innerHTML=M.map(x=>`<div style="width:${x[1]/t*100}%;background:${x[2]}"></div>`).join('');$('mk').innerHTML=M.map(x=>`<div><i style="background:${x[2]}"></i>${x[0]}<b>${nt(x[1])}</b></div>`).join('')}
+ for(const i of['x1','x2','x3'])$(i).hidden=!c;
+ if(c){$('x1').textContent=`以你的試算：房價 ${wan(c.p)}，頭期款 ${wan(c.d)}，等於 ${(q*100).toFixed(0)}%，要貸 ${wan(c.L)}。`;
+  $('x2').textContent=`以你的試算：利率 ${c.r}% 月付 ${nt(c.m)}；如果升 0.25 個百分點，每月多付 ${nt(pmt(c.L,c.r+.25,c.y)-c.m)}。`;
+  $('x3').textContent=`以你的試算：仲介費 1–2% 約 ${wan(c.p*.01)}到 ${wan(c.p*.02)}，貸款設定登記費約 ${nt(c.L*1e4*.0012)}。`}
+ const S=[...recs].sort((a,b)=>a.m-b.m);$('has').hidden=!S.length;$('none').hidden=!!S.length;
+ $('ch').textContent=S.length>1?`月付最少和最多差 ${nt(S[S.length-1].m-S[0].m)}`:'每月付款';
+ $('rb').innerHTML=bars(S.map((r,i)=>({id:r.id,a:'load',t:`${r.name}（${wan(r.p)}）`,m:r.m,c:!i&&S.length>1?'low':''})));
+ $('wp').hidden=!c;if(c){const st=c.p>=800?200:c.p>=200?50:10;$('wn').textContent=`頭期款 ${(q*100).toFixed(0)}%、${c.y} 年、利率 ${c.r}%，黃色是你目前的房價。`;
+  $('wb').innerHTML=bars([-2,-1,0,1,2].map(i=>c.p+i*st).filter(p=>p>0).map(p=>({id:p,a:'price',t:wan(p),m:pmt(p*(1-q),c.r,c.y),c:p===c.p?'now':''})))}
+ $('rl').innerHTML=recs.map(r=>`<article class="c"><h3>${esc(r.name)}</h3><div class="mute">${esc(r.at)}</div><div>房價 ${wan(r.p)}，頭期款 ${wan(r.d)}，${+r.y} 年，利率 ${+r.r}%</div><div>月付 <b>${nt(r.m)}</b>，總利息 ${wan(r.int/1e4)}${r.b?`，佔月薪 ${(+r.b).toFixed(1)}%`:''}</div><div class="a"><button data-load="${esc(r.id)}">帶回試算</button><button class="d" data-del="${esc(r.id)}" aria-label="刪除 ${esc(r.name)}">刪除</button></div></article>`).join('');
+}
+const fillIn=()=>{for(const k in v)$(k).value=v[k]};
+const I={p1:['試算','M5 3h14v18H5zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01'],p2:['評估','M4 19a9 9 0 1 1 16 0M12 15l4-6'],p3:['小知識','M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14'],p4:['紀錄','M5 20V10M12 20V4M19 20v-7']};
+function show(t,top){tab=t;for(const p in I)$(p).hidden=p!==t;$('nav').innerHTML=Object.keys(I).map(p=>`<button data-tab="${p}" ${p===t?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${I[p][1]}"/></svg>${I[p][0]}</button>`).join('');if(top)scrollTo(0,0)}
+document.addEventListener('input',e=>{if(e.target.id in v){v[e.target.id]=e.target.value;$('msg').textContent='';draw();keep()}});
+$('save').onclick=()=>{const c=calc();if(!c)return;const d=new Date(),z=x=>String(x).padStart(2,'0');
+ recs.unshift({id:String(d.getTime()),name:$('name').value.trim()||'房價 '+wan(c.p),at:`${d.getFullYear()}/${z(d.getMonth()+1)}/${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}`,...c,b:err('salary')?0:c.m/num('salary')*100});
+ $('name').value='';$('msg').textContent=keep()?`已儲存，目前有 ${recs.length} 筆紀錄。`:'已加入紀錄，但這個瀏覽器不允許保存，關掉頁面就會消失。';draw()};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
+ if(D.tab)show(D.tab,1);
+ if(D.load){const r=recs.find(x=>x.id===D.load);if(r){v.price=''+r.p;v.down=''+r.d;v.years=''+r.y;v.rate=''+r.r;fillIn();draw();keep();show('p1',1);$('msg').textContent=`已帶入「${r.name}」。`}}
+ if(D.price){const c=calc();v.price=D.price;v.down=''+Math.round(D.price*c.d/c.p*10)/10;fillIn();draw();keep()}
+ if(D.del){const i=recs.findIndex(x=>x.id===D.del);if(i>-1){gone=[i,recs[i]];recs.splice(i,1);keep();draw();$('undo').hidden=false}}
+ if(b.id==='ub'&&gone){recs.splice(gone[0],0,gone[1]);gone=null;keep();draw();$('undo').hidden=true}});
+fillIn();show('p1');draw();
+}
+</script>
+</body>
 </html>
